@@ -1,0 +1,34 @@
+{
+  "title": "Arquitectura Biomimética de Gestión Jerárquica de Memoria y Carga Dinámica de Pesos Atomizados para Inferencia de Redes Neuronales en Hardware Restringido — CPU Simulator (E0-E13)",
+  "creators": [
+    {
+      "name": "Contreras Ruiz Velasco, Francisco Javier",
+      "orcid": ""
+    }
+  ],
+  "license": "cc0-1.0",
+  "access_right": "open",
+  "description": "<p>Simulador de eventos discretos en Python/CPU que valida una arquitectura de inferencia inspirada en la organización funcional del sistema nervioso de <em>Drosophila melanogaster</em> (estrato aferente, VNC, Cuerpo Fungiforme, Complejo Central) para modelos Mixture-of-Experts con VRAM limitada: partición de pesos residente/frío, atomización estadística de expertos de baja frecuencia, prefetch con umbral γ_fetch acotado por demanda, veto GABAérgico y política LFRU ponderado.</p><p>Resultados (30 000 tokens pareados, PCIe 3.0 x16, 16 GB VRAM): hit-rate 87,9% → 96,3%, stall 1,180 → 0,068 ms/token (17,4×), con cuarta parte de VRAM para el mismo rendimiento. El router realizable inspirado en el Cuerpo Fungiforme (Kenyon cells + MBON + conteos en línea) alcanza 96,0%, ~70% del techo de Bayes observable. Matriz completa E0-E13 incluida (experiments.csv, 89 corridas).</p><p>Código: <a href=\"https://github.com/Eremosisima/biomimetic-moe-memory\">https://github.com/Eremosisima/biomimetic-moe-memory</a></p>",
+  "keywords": [
+    "mixture-of-experts",
+    "weight offloading",
+    "prefetch",
+    "cache replacement",
+    "biomimetic",
+    "drosophila",
+    "mushroom body",
+    "prior art",
+    "defensive publication",
+    "PCIe",
+    "VRAM",
+    "simulation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Eremosisima/biomimetic-moe-memory",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Publicación defensiva CC0 1.0. Repositorio GitHub con commit de marca de tiempo. Estrategia replicada del proyecto Open Photonic GPU (Zenodo 10.5281/zenodo.24323250)."
+}
